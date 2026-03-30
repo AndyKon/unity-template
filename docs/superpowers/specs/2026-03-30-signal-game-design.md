@@ -8,7 +8,7 @@
 **Price point:** $2.99–$4.99
 **Play time:** ~90 minutes (critical path), 2–3 hours (thorough)
 **Visual style:** Pixel art, limited dark palettes, AI-generated with manual cleanup
-**Audio:** Ambient soundscapes, minimal atmospheric soundtrack, text-only (no voice acting)
+**Audio:** Ambient soundscapes, minimal atmospheric soundtrack, self-recorded voice acting
 
 ## Core Concept
 
@@ -114,6 +114,8 @@ No ending is "the good ending." Each gives the player different amounts of infor
 - Content is data-driven (scriptable objects or JSON) — not hardcoded
 - Conditional text: same trigger point, different text based on discovery flags
 - No branching dialogue trees — linear text with flag-based variants
+- Voice lines tied to narration entries — text displays alongside audio playback
+- Voice scripts generated from the narrative data files to streamline recording sessions
 
 ### Save System
 
@@ -153,6 +155,7 @@ No ending is "the good ending." Each gives the player different amounts of infor
 - **UI:** Interaction sounds (clicks, terminal beeps, door mechanisms)
 - **Music:** 1–2 atmospheric tracks per section, looping. Minimal, tension-building.
 - **Sourcing:** Royalty-free libraries and/or AI-generated (Suno, etc.)
+- **Voice acting:** Self-recorded by developer. ARIA's monologue and terminal readouts are voiced. Scripts derived from narrative data files. Voice modulation applied in post (e.g., Audacity, AI voice effects) to fit the AI character.
 
 ## Scope Boundaries
 
@@ -169,7 +172,7 @@ No ending is "the good ending." Each gives the player different amounts of infor
 
 ### Out of Scope (Not MVP)
 
-- Voice acting
+- Professional/external voice acting
 - Controller support
 - Multiple language localization
 - Achievements (can add post-launch)
